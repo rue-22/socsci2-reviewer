@@ -1,3 +1,7 @@
+export const title = "Long Exam 1";
+export const subtitle = "Plato, Aristotle, Augustine, Aquinas, Machiavelli";
+export const sections = "Sections I, II & III — Questions 1–75";
+
 export const quizData = [
   // ─── SECTION 1: Questions 1–25 ───────────────────────────────────
   {
